@@ -1,0 +1,19 @@
+\documentclass{mmebernatchez}
+\lecon{10.1}\titrelecon{Interpréter des histogrammes}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\begin{document}
+
+\begin{aretenir}
+Un histogramme montre la \textbf{forme} de la distribution :
+\begin{itemize}[itemsep=1pt]
+\item \textbf{symétrique} : les bandes sont semblables des deux côtés du centre ;
+\item \textbf{asymétrique} : une « queue » s'étire d'un côté ;
+\item on repère l'intervalle le plus fréquent (\textbf{classe modale}) et les intervalles vides.
+\end{itemize}
+À partir d'un histogramme, on peut trouver l'intervalle qui contient la \textbf{médiane} et calculer des pourcentages.
+\end{aretenir}
+\begin{exemple}[Interpréter]
+Temps de trajet de 40 élèves.\begin{center}\begin{tikzpicture}\begin{axis}[ybar=0pt,bar width=1,width=9cm,height=5cm,ymin=0,ymax=15,ytick distance=2,xmin=-0.6,xmax=4.6,xtick={0,1,2,3,4},xticklabels={{0-10},{10-20},{20-30},{30-40},{40-50}},ylabel={Élèves},xlabel={Temps (min)},ticklabel style={font=\scriptsize},label style={font=\small},ymajorgrids,grid style={gray!30},axis lines*=left]\addplot[fill=bleu!40,draw=bleu] coordinates {(0,6)(1,14)(2,11)(3,6)(4,3)};\end{axis}\end{tikzpicture}\end{center}
+a) Classe modale ? b) Dans quel intervalle est la médiane ? c) Quel pourcentage met au moins 30 minutes ?
+\rep{25pt}{a) 10 à <20 \quad b) la 20\textsuperscript{e} valeur est dans 10 à <20 et la 21\textsuperscript{e} dans 20 à <30 : la médiane est d'environ 20 min \quad c) $\frac{9}{40}=22{,}5\,\%$}
+\end{exemple}
+\end{document}
