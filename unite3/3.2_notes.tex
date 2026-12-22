@@ -1,0 +1,23 @@
+\documentclass{mmebernatchez}
+\lecon{3.2}\titrelecon{La proportionnalité dans les tableaux et les graphiques}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\begin{document}
+
+\begin{aretenir}
+Une \textbf{relation proportionnelle} :
+\begin{itemize}[itemsep=1pt]
+\item dans une \textbf{table de valeurs}, le rapport $\frac yx$ est le même pour toutes les lignes ;
+\item sur un \textbf{graphique}, les points sont sur une \textbf{droite qui passe par l'origine} $(0,0)$.
+\end{itemize}
+Le rapport constant $\frac yx$ s'appelle la \textbf{constante de proportionnalité} (le taux unitaire). L'équation est $y=kx$.
+\end{aretenir}
+\begin{exemple}[Table de valeurs]
+Un robinet coule à débit constant.\par\begin{center}\begin{tabular}{|c|c|c|c|c|}\hline Temps (min) & 2 & 3 & 5 & 8\\\hline Eau (L) & 9 & 13{,}5 & 22{,}5 & 36\\\hline\end{tabular}\end{center}La relation est-elle proportionnelle ? Quelle est la constante ?
+\rep{25pt}{$\frac92=\frac{13{,}5}3=\frac{22{,}5}5=\frac{36}8=4{,}5$ : oui, $4{,}5$ L/min ; $E=4{,}5t$}
+\end{exemple}
+\begin{exemple}[Graphique]
+Lequel des graphiques représente une relation proportionnelle ?\par\begin{minipage}{0.48\linewidth}\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,width=6cm,height=4.2cm,xmin=0,xmax=5,ymin=0,ymax=10,xlabel={$x$},ylabel={$y$},ticklabel style={font=\scriptsize},label style={font=\small}]\addplot[encre,thick,domain=0:5] {2*x};\end{axis}\end{tikzpicture}\end{center}
+\centering A\end{minipage}\hfill\begin{minipage}{0.48\linewidth}\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,width=6cm,height=4.2cm,xmin=0,xmax=5,ymin=0,ymax=10,xlabel={$x$},ylabel={$y$},ticklabel style={font=\scriptsize},label style={font=\small}]\addplot[encre,thick,domain=0:5] {1.5*x+2};\end{axis}\end{tikzpicture}\end{center}
+\centering B\end{minipage}
+\rep{20pt}{A : la droite passe par l'origine. B ne passe pas par $(0,0)$.}
+\end{exemple}
+\end{document}
