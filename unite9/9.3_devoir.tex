@@ -1,0 +1,13 @@
+\documentclass{mmebernatchez}
+\lecon{9.3}\titrelecon{Les histogrammes}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\begin{document}
+
+\begin{question}Trace l'histogramme des temps de devoir (leçon 9.2).\begin{center}\begin{tikzpicture}\begin{axis}[ybar=0pt,bar width=1,width=9cm,height=5cm,ymin=0,ymax=7,ytick distance=1,xmin=-0.6,xmax=3.6,xtick={0,1,2,3},xticklabels={{10-20},{20-30},{30-40},{40-50}},ylabel={Fréquence},xlabel={Temps (min)},ticklabel style={font=\scriptsize},label style={font=\small},ymajorgrids,grid style={gray!30},axis lines*=left]\ifenseignant\addplot[fill=reponse!40,draw=reponse] coordinates {(0,4)(1,6)(2,3)(3,2)};\fi\end{axis}\end{tikzpicture}\end{center}
+\rep{25pt}{}\end{question}
+
+\begin{question}Lis l'histogramme des tailles (cm) d'une classe.\begin{center}\begin{tikzpicture}\begin{axis}[ybar=0pt,bar width=1,width=9cm,height=5cm,ymin=0,ymax=10,ytick distance=1,xmin=-0.6,xmax=4.6,xtick={0,1,2,3,4},xticklabels={{140-145},{145-150},{150-155},{155-160},{160-165}},ylabel={Nombre d'élèves},xlabel={Taille (cm)},ticklabel style={font=\scriptsize},label style={font=\small},ymajorgrids,grid style={gray!30},axis lines*=left]\addplot[fill=bleu!40,draw=bleu] coordinates {(0,2)(1,5)(2,9)(3,6)(4,3)};\end{axis}\end{tikzpicture}\end{center}
+a) Combien d'élèves ? b) Quel intervalle est le plus fréquent ? c) Combien d'élèves mesurent au moins 155~cm ?\rep{25pt}{a) 25 \quad b) 150 à <155 \quad c) 9}\end{question}
+
+\begin{question}Explique pourquoi on ne peut pas faire un histogramme de la couleur préférée.\rep{25pt}{Les couleurs sont des catégories, pas des données continues en intervalles.}\end{question}
+
+\end{document}

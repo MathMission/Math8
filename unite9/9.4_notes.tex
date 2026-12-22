@@ -1,0 +1,20 @@
+\documentclass{mmebernatchez}
+\lecon{9.4}\titrelecon{Les diagrammes de dispersion}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\begin{document}
+
+\begin{aretenir}
+Un \textbf{diagramme de dispersion} (nuage de points) représente deux variables pour chaque individu : un point $(x,y)$ par individu.\par
+Il permet de voir s'il y a une \textbf{relation} entre les variables :
+\begin{itemize}[itemsep=1pt]
+\item \textbf{relation positive} : quand $x$ augmente, $y$ a tendance à augmenter ;
+\item \textbf{relation négative} : quand $x$ augmente, $y$ a tendance à diminuer ;
+\item \textbf{aucune relation} : les points sont dispersés sans tendance.
+\end{itemize}
+Plus les points sont près d'une droite, plus la relation est \textbf{forte}. Un point loin des autres est une \textbf{valeur aberrante}.
+\end{aretenir}
+\begin{exemple}[Interpréter]
+Le graphique montre le temps d'étude et le résultat à un test.\begin{center}\begin{tikzpicture}\begin{axis}[width=8cm,height=5.5cm,xmin=0,xmax=9,ymin=50,ymax=100,xtick distance=1,ytick distance=10,xlabel={Heures d'étude},ylabel={Résultat (\%)},grid=both,grid style={gray!30},ticklabel style={font=\scriptsize},label style={font=\small}]\addplot[only marks,mark=*,bleu] coordinates {(1,55)(2,60)(2,68)(3,65)(4,72)(5,78)(5,70)(6,85)(7,88)(8,90)};\end{axis}\end{tikzpicture}\end{center}
+
+\rep{20pt}{Relation positive assez forte : plus on étudie, meilleur est le résultat (en général).}
+\end{exemple}
+\end{document}
