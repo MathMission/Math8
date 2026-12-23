@@ -1,0 +1,19 @@
+\documentclass{mmebernatchez}
+\lecon{4.14}\titrelecon{Le codage pour analyser des données}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+\begin{aretenir}
+Un programme peut \textbf{analyser des données} rapidement : calculer une moyenne, trouver le minimum et le maximum, compter les données qui respectent une condition.\par
+En Python, on garde les données dans une \textbf{liste} : \texttt{temps = [12.5, 14.1, 11.8]}. Fonctions utiles : \texttt{len()}, \texttt{sum()}, \texttt{min()}, \texttt{max()}, \texttt{sorted()}.
+\end{aretenir}
+\begin{exemple}[Analyser]
+Que fait ce programme ? Quelle décision peut-il aider à prendre ?\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small ventes = [42, 55, 38, 61, 70, 48, 35]   \# par jour\\
+moyenne = sum(ventes) / len(ventes)\\
+print("Moyenne :", round(moyenne, 1))\\
+for v in ventes:\\
+\hspace*{2em}if v > moyenne:\\
+\hspace*{4em}print("Bonne journée :", v)\end{minipage}}\end{center}
+
+\rep{25pt}{Il calcule la moyenne (49,9) et affiche les jours au-dessus (55, 61, 70). Il aide à choisir les jours où prévoir plus d'employés.}
+\end{exemple}
+\end{document}

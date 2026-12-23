@@ -1,13 +1,12 @@
 \documentclass{mmebernatchez}
-\lecon{7.3}\titrelecon{Représenter des suites avec des équations}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{7.3}\titrelecon{Interpréter des diagrammes de dispersion}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
-\begin{question}Écris l'équation de la suite, puis trouve le rang du terme donné. \quad a) $5, 9, 13, \ldots$ ; 101 \quad b) $12, 19, 26, \ldots$ ; 194 \quad c) $50, 47, 44, \ldots$ ; 2\rep{30pt}{a) $t=4n+1$ ; 25 \quad b) $t=7n+5$ ; 27 \quad c) $t=53-3n$ ; 17}\end{question}
+\begin{question}Utilise le diagramme ci-dessous (heures de télé par jour et résultat en mathématiques).\begin{center}\begin{tikzpicture}\begin{axis}[width=8cm,height=5.5cm,xmin=0,xmax=6,ymin=50,ymax=95,xtick distance=1,ytick distance=5,xlabel={Heures de télé},ylabel={Résultat (\%)},grid=both,grid style={gray!30},ticklabel style={font=\scriptsize},label style={font=\small}]\addplot[only marks,mark=*,bleu] coordinates {(0.5,88)(1,85)(1.5,80)(2,82)(2.5,75)(3,72)(3.5,70)(4,65)(1,60)(5,58)};\end{axis}\end{tikzpicture}\end{center}
+a) Décris la relation. b) Y a-t-il une valeur aberrante ? c) Prédis le résultat d'un élève qui regarde 4,5~h de télé.\rep{30pt}{a) négative, assez forte \quad b) le point $(1, 60)$ \quad c) environ 62\,\%}\end{question}
 
-\begin{question}Le nombre 150 fait-il partie de la suite $t=8n+6$ ? Et 155 ?\rep{25pt}{$8n=144$ : $n=18$ oui ; $8n=149$ : non}\end{question}
+\begin{question}Explique la différence entre l'interpolation et l'extrapolation. Laquelle est la plus fiable ?\rep{25pt}{Interpolation : entre les données (plus fiable) ; extrapolation : au-delà.}\end{question}
 
-\begin{question}Une salle de spectacle a 18 sièges dans la 1\textsuperscript{re} rangée et 2 de plus à chaque rangée. Quelle rangée a 60 sièges ?\rep{25pt}{$t=2n+16=60$ : rangée 22}\end{question}
-
-\begin{question}Lucas épargne : il a 40~\$ et ajoute 15~\$ par semaine. Après combien de semaines aura-t-il 310~\$ ?\rep{25pt}{$15n+40=310$ : 18 semaines}\end{question}
+\begin{question}Un élève conclut : « Regarder la télé fait baisser les notes. » Cette conclusion est-elle justifiée ?\rep{25pt}{Pas nécessairement : une relation n'est pas une preuve de cause.}\end{question}
 
 \end{document}

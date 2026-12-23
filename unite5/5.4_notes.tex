@@ -1,22 +1,19 @@
 \documentclass{mmebernatchez}
-\lecon{5.4}\titrelecon{Les angles et les droites sécantes}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.4}\titrelecon{Les transformations dans le plan cartésien}\typedoc{Notes de cours}\credit{}
 \begin{document}
 
 \begin{aretenir}
-Quand deux droites se croisent (droites \textbf{sécantes}), elles forment 4 angles.
-\begin{itemize}[itemsep=1pt]
-\item Les angles \textbf{opposés par le sommet} sont \textbf{égaux}.
-\item Les angles \textbf{adjacents} sur une droite sont \textbf{supplémentaires} (somme $180^\circ$).
-\item Les angles autour d'un point totalisent $360^\circ$.
-\end{itemize}
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabular}{|l|l|}\hline\rowcolor{papier} Transformation & Règle (centre ou axe à l'origine)\\\hline
+Translation $(a,b)$ & $(x,y)\rightarrow(x+a,\,y+b)$\\\hline
+Réflexion sur l'axe des $x$ & $(x,y)\rightarrow(x,-y)$\\\hline
+Réflexion sur l'axe des $y$ & $(x,y)\rightarrow(-x,y)$\\\hline
+Rotation $90^\circ$ antihoraire & $(x,y)\rightarrow(-y,x)$\\\hline
+Rotation $180^\circ$ & $(x,y)\rightarrow(-x,-y)$\\\hline
+Homothétie de facteur $k$ & $(x,y)\rightarrow(kx,ky)$\\\hline\end{tabular}\end{center}
+Translations, réflexions et rotations donnent une image \textbf{congruente} ; l'homothétie donne une image \textbf{semblable}. On peut \textbf{prédire} l'image avant de la tracer.
 \end{aretenir}
-\begin{exemple}[Trouver des angles]
-Deux droites se croisent. Un des angles mesure $65^\circ$. Trouve les trois autres.\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\draw[thick] (-2,-1)--(2,1);\draw[thick] (-2,1)--(2,-1);\node at (0.9,0){$65^\circ$};\node at (0,0.6){$a$};\node at (-0.9,0){$b$};\node at (0,-0.6){$c$};\end{tikzpicture}\end{center}
-
-\rep{15pt}{$b=65^\circ$ (opposé) ; $a=c=115^\circ$ (supplémentaires)}
-\end{exemple}
-\begin{exemple}[Algèbre]
-Deux angles opposés par le sommet mesurent $3x+10$ et $5x-20$. Trouve $x$.
-\rep{25pt}{$3x+10=5x-20$ : $x=15$ ; chaque angle mesure $55^\circ$.}
+\begin{exemple}[Combiner]
+Trouve l'image de $A(3,1)$ par une réflexion sur l'axe des $y$, suivie d'une translation de 4 vers le bas.
+\rep{25pt}{$(-3,1)\rightarrow(-3,-3)$}
 \end{exemple}
 \end{document}

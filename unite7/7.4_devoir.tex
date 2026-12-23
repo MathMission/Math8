@@ -1,13 +1,15 @@
 \documentclass{mmebernatchez}
-\lecon{7.4}\titrelecon{Les suites décroissantes}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{7.4}\titrelecon{Le taux de variation dans un diagramme de dispersion}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
-\begin{question}Trouve le terme général et le 12\textsuperscript{e} terme. \quad a) $45, 41, 37, \ldots$ \quad b) $7, 4, 1, \ldots$ \quad c) $2, -3, -8, \ldots$\rep{25pt}{a) $49-4n$ ; 1 \quad b) $10-3n$ ; $-26$ \quad c) $7-5n$ ; $-53$}\end{question}
+\begin{question}Une droite d'ajustement passe par $(2, 30)$ et $(8, 75)$, où $x$ est le nombre d'heures de travail et $y$ le revenu (\$). Trouve le taux de variation et interprète-le.\rep{25pt}{$\frac{45}{6}=7{,}5$ : environ 7,50 \$ par heure de plus}\end{question}
 
-\begin{question}Une bougie mesure 24~cm et fond de 1,5~cm par heure. Écris l'équation et trouve après combien d'heures elle mesure 6~cm.\rep{25pt}{$t=24-1{,}5n$ ; 12 h}\end{question}
+\begin{question}La valeur d'une moto passe de 12\,000~\$ (neuve) à environ 4500~\$ après 6 ans, selon la droite d'ajustement. Quel est le taux de variation ? Interprète-le.\rep{25pt}{$\frac{4500-12\,000}{6}=-1250$ : elle perd environ 1250 \$ par année}\end{question}
 
-\begin{question}Le terme général d'une suite est $t=60-7n$. Quel est le premier terme négatif ? Quel est son rang ?\rep{25pt}{$n=9$ : $-3$}\end{question}
-
-\begin{question}Une voiture de 32\,000~\$ perd 2500~\$ de valeur par année. Quelle est sa valeur après 6 ans ? Quand vaudra-t-elle moins de 10\,000~\$ ?\rep{25pt}{$17\,000$ \$ ; après 9 ans ($9\,500$ \$)}\end{question}
+\begin{question}Trace un diagramme de dispersion, une droite d'ajustement et trouve le taux de variation.\begin{center}\renewcommand{\arraystretch}{1.25}\begin{tabular}{|c|c|c|c|c|c|c|}\hline\rowcolor{papier}Temps (min) & 0 & 5 & 10 & 15 & 20 & 25\\\hline
+Distance (km) & 0 & 1,1 & 1,9 & 3,1 & 4,0 & 4,9\\\hline
+\end{tabular}\end{center}
+\begin{center}\begin{tikzpicture}\begin{axis}[width=8cm,height=5.5cm,xmin=0,xmax=30,ymin=0,ymax=6,xtick distance=5,ytick distance=1,xlabel={Temps (min)},ylabel={Distance (km)},grid=both,grid style={gray!30},ticklabel style={font=\scriptsize},label style={font=\small}]\ifenseignant\addplot[only marks,mark=*,reponse] coordinates {(0,0)(5,1.1)(10,1.9)(15,3.1)(20,4)(25,4.9)};\fi\end{axis}\end{tikzpicture}\end{center}
+\rep{10pt}{environ 0,2 km/min (12 km/h)}\end{question}
 
 \end{document}

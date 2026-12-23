@@ -1,0 +1,22 @@
+\documentclass{mmebernatchez}
+\lecon{4.15}\titrelecon{Lire et modifier du code d'analyse de données}\typedoc{Devoir}\credit{}
+\begin{document}
+
+\begin{question}Ce programme est-il efficace ? Améliore-le.\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small temps = [52, 48, 61, 55, 47]\\
+for t in temps:\\
+\hspace*{2em}moyenne = sum(temps) / len(temps)\\
+\hspace*{2em}if t < moyenne:\\
+\hspace*{4em}print(t)\end{minipage}}\end{center}
+\rep{25pt}{Non : la moyenne est recalculée à chaque tour. On la calcule une fois avant la boucle.}\end{question}
+
+\begin{question}Que se passe-t-il si on ajoute la valeur 200 à la liste \texttt{temps} ? Quelle mesure serait plus juste ?\rep{25pt}{La moyenne augmente beaucoup (valeur aberrante) ; la médiane serait plus juste.}\end{question}
+
+\begin{question}Modifie ce programme pour qu'il affiche le pourcentage d'élèves qui ont réussi (note $\ge60$).\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small notes = [72, 55, 64, 90, 48, 81]\\
+reussi = 0\\
+for n in notes:\\
+\hspace*{2em}if n >= 60:\\
+\hspace*{4em}reussi = reussi + 1\\
+print(reussi)\end{minipage}}\end{center}
+\rep{25pt}{\texttt{print(reussi / len(notes) * 100)} : 66,7}\end{question}
+
+\end{document}

@@ -1,0 +1,15 @@
+\documentclass{mmebernatchez}
+\lecon{7.6}\titrelecon{Les diagrammes de Venn et en arbre}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+\begin{aretenir}
+Un \textbf{diagramme de Venn} montre des ensembles qui se chevauchent. La région commune contient les éléments qui sont dans \textbf{les deux} ensembles.\par
+\begin{center}\begin{tikzpicture}[scale=0.8]\draw[thick] (0,0) circle (1.3) (1.6,0) circle (1.3);\node at (-0.5,0){12};\node at (0.8,0){5};\node at (2.1,0){8};\node at (-0.6,1.5){Soccer};\node at (2.2,1.5){Natation};\draw (-1.8,-1.6) rectangle (3.4,1.9);\node at (3,-1.3){10};\end{tikzpicture}\end{center}
+Ici, sur 35 élèves : $P(\text{soccer et natation})=\frac5{35}$ ; $P(\text{soccer ou natation})=\frac{25}{35}$.\par
+Un \textbf{diagramme en arbre} montre tous les résultats possibles de plusieurs étapes ; on multiplie les probabilités le long d'une branche.
+\end{aretenir}
+\begin{exemple}[Arbre]
+On lance une pièce et on tourne une roulette à 3 couleurs égales. Combien de résultats ? $P(\text{pile et rouge})$ ?
+\rep{25pt}{$2\times3=6$ ; $\frac12\times\frac13=\frac16$}
+\end{exemple}
+\end{document}

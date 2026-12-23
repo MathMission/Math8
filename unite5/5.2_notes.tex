@@ -1,19 +1,18 @@
 \documentclass{mmebernatchez}
-\lecon{5.2}\titrelecon{Le volume et la capacité d'un cylindre}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.2}\titrelecon{Construire des objets à partir de leurs vues}\typedoc{Notes de cours}\credit{}
 \begin{document}
 
 \begin{aretenir}
-Un cylindre est un « prisme » dont la base est un cercle :
-\[ V=A_{\text{base}}\times h=\pi r^2h \]
-Capacité : $1\text{ cm}^3=1\text{ mL}$, $1000\text{ cm}^3=1\text{ L}$.
+On peut \textbf{construire} un objet ou une maquette à partir de ses \textbf{vues} de face, de dessus et de côté, ou d'un \textbf{dessin en perspective}.\par
+\begin{enumerate}[itemsep=1pt]
+\item On commence par la vue de dessus (la « base » de l'objet).
+\item On utilise les vues de face et de côté pour trouver la hauteur de chaque colonne.
+\item On vérifie que l'objet construit donne bien les trois vues.
+\end{enumerate}
+Avec une \textbf{échelle} (1~cube $=$ 1~m), la maquette représente un vrai bâtiment.
 \end{aretenir}
-\begin{exemple}[Canette]
-Une canette a un rayon de 3,3~cm et une hauteur de 12~cm. Trouve sa capacité.\begin{center}\begin{tikzpicture}[scale=0.6,every node/.style={font=\small}]\draw[thick] (0,0) ellipse (1.65 and 0.495);\draw[thick] (-1.65,0)--(-1.65,3) (1.65,0)--(1.65,3);\draw[thick] (0,3) ellipse (1.65 and 0.495);\draw (0,3)--(1.65,3) node[midway,above]{3,3 cm};\node[right] at (1.65,1.5){12 cm};\end{tikzpicture}\end{center}
-
-\rep{15pt}{$V=\pi(3{,}3)^2(12)\approx410{,}5$ cm$^3$, soit environ 410 mL}
-\end{exemple}
-\begin{exemple}[Trouver la hauteur]
-Un cylindre de rayon 5~cm contient 1~L. Quelle est sa hauteur ?
-\rep{25pt}{$1000=\pi(25)h$, donc $h\approx12{,}7$ cm}
+\begin{exemple}[Construire]
+Vue de dessus : 2 rangées de 3 carrés. Vue de face : hauteurs 2, 1, 1. Vue de côté : hauteurs 2, 2. Combien de cubes au minimum ?
+\rep{25pt}{La colonne de gauche a 2 cubes de haut dans les deux rangées : $2+2+1+1+1+1=8$ cubes.}
 \end{exemple}
 \end{document}

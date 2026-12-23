@@ -1,18 +1,15 @@
 \documentclass{mmebernatchez}
-\lecon{5.5}\titrelecon{Les droites parallèles et les sécantes}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.5}\titrelecon{Les homothéties}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Une \textbf{sécante} (ou transversale) coupe deux droites parallèles et forme 8 angles.
-\begin{itemize}[itemsep=1pt]
-\item \textbf{Angles correspondants} (même position, forme de F) : \textbf{égaux}.
-\item \textbf{Angles alternes-internes} (forme de Z, entre les parallèles) : \textbf{égaux}.
-\item \textbf{Angles intérieurs du même côté} (forme de C) : \textbf{supplémentaires}.
-\end{itemize}
+Une \textbf{homothétie} (dilatation) agrandit ou réduit une figure à partir d'un \textbf{centre} et d'un \textbf{facteur d'échelle} $k$. L'image est \textbf{semblable} à la figure de départ.\par
+Homothétie de centre l'origine et de facteur $k$ : $(x,y)\rightarrow(kx,\,ky)$.\par
+Chaque point image est sur la droite qui relie le centre au point de départ, $k$ fois plus loin.
 \end{aretenir}
-\begin{exemple}[Trouver les 8 angles]
-La sécante coupe deux parallèles. Un angle mesure $70^\circ$.\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\draw[thick,<->] (-3,1)--(3,1);\draw[thick,<->] (-3,-1)--(3,-1);\draw[thick] (-1.6,-2)--(1.6,2);\node at (1.3,1.3){$70^\circ$};\node at (0.4,1.3){$a$};\node at (0.4,0.7){$b$};\node at (1.3,0.7){$c$};\node at (-0.5,-0.7){$d$};\node at (-1.4,-0.7){$e$};\node at (-1.4,-1.3){$f$};\node at (-0.5,-1.3){$g$};\end{tikzpicture}\end{center}
+\begin{exemple}[Agrandir]
+Effectue l'homothétie de centre l'origine et de facteur 2 du triangle $A(1,1)$, $B(3,1)$, $C(1,2)$.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (1,1)--(3,1)--(1,2)--cycle;\node[bleu,font=\scriptsize] at (1.35,1.35){$A$};\node[bleu,font=\scriptsize] at (3.35,1.35){$B$};\node[bleu,font=\scriptsize] at (1.35,2.35){$C$};\ifenseignant \draw[very thick,reponse,fill=reponse!15] (2,2)--(6,2)--(2,4)--cycle;\node[reponse,font=\scriptsize] at (2.35,2.35){$A'$};\node[reponse,font=\scriptsize] at (6.35,2.35){$B'$};\node[reponse,font=\scriptsize] at (2.35,4.35){$C'$};\fi \end{tikzpicture}\end{center}
 
-\rep{30pt}{$b=70^\circ$ (opposé) ; $a=c=110^\circ$ ; en bas, les angles sont les mêmes : $e=70^\circ$ (correspondant à $b$), $g=70^\circ$, $d=f=110^\circ$.}
+\rep{15pt}{$A'(2,2)$, $B'(6,2)$, $C'(2,4)$}
 \end{exemple}
 \end{document}

@@ -1,15 +1,14 @@
 \documentclass{mmebernatchez}
-\lecon{5.4}\titrelecon{Les angles et les droites sécantes}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.4}\titrelecon{Les transformations dans le plan cartésien}\typedoc{Devoir}\credit{}
 \begin{document}
 
-\begin{question}Deux droites se croisent. Trouve les trois autres angles si un angle mesure : a) $40^\circ$ \quad b) $90^\circ$ \quad c) $123^\circ$\rep{25pt}{a) $140^\circ, 40^\circ, 140^\circ$ \quad b) $90^\circ$ partout \quad c) $57^\circ, 123^\circ, 57^\circ$}\end{question}
+\begin{question}Effectue une rotation de $90^\circ$ antihoraire du triangle $(1,1)$, $(4,1)$, $(1,3)$ autour de l'origine.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (1,1)--(4,1)--(1,3)--cycle;\ifenseignant \draw[very thick,reponse,fill=reponse!15] (-1,1)--(-1,4)--(-3,1)--cycle;\fi \end{tikzpicture}\end{center}
+\rep{10pt}{$(-1,1)$, $(-1,4)$, $(-3,1)$}\end{question}
 
-\begin{question}Trois droites se croisent en un point et forment six angles. Quatre d'entre eux mesurent $50^\circ$, $70^\circ$, $50^\circ$ et $70^\circ$. Trouve les deux autres.\rep{25pt}{$60^\circ$ chacun}\end{question}
+\begin{question}Prédis, puis vérifie : image de $(-2,5)$ par a) une réflexion sur l'axe des $x$ \quad b) une rotation de $180^\circ$ \quad c) une translation $(x,y)\rightarrow(x+6,\,y-2)$\rep{25pt}{a) $(-2,-5)$ \quad b) $(2,-5)$ \quad c) $(4,3)$}\end{question}
 
-\begin{question}Deux angles adjacents sur une droite mesurent $2x$ et $x+30$. Trouve chaque angle.\rep{25pt}{$3x+30=180$ : $x=50$ ; $100^\circ$ et $80^\circ$}\end{question}
+\begin{question}Quelle transformation unique a le même effet qu'une réflexion sur l'axe des $x$ suivie d'une réflexion sur l'axe des $y$ ?\rep{25pt}{une rotation de $180^\circ$}\end{question}
 
-\begin{question}Explique pourquoi les angles opposés par le sommet sont égaux.\rep{30pt}{Chacun est supplémentaire du même angle adjacent : $180^\circ-a$.}\end{question}
-
-\begin{question}Des ciseaux ouverts forment un angle de $35^\circ$ entre les lames. Quel angle forment les poignées ? Pourquoi ?\rep{25pt}{$35^\circ$ : angles opposés par le sommet}\end{question}
+\begin{question}Le carré $(0,0)$, $(2,0)$, $(2,2)$, $(0,2)$ devient $(1,-3)$, $(3,-3)$, $(3,-1)$, $(1,-1)$. Décris la transformation.\rep{25pt}{translation de 1 vers la droite et 3 vers le bas}\end{question}
 
 \end{document}

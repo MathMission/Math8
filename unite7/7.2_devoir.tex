@@ -1,13 +1,17 @@
 \documentclass{mmebernatchez}
-\lecon{7.2}\titrelecon{Des expressions équivalentes pour le terme général}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{7.2}\titrelecon{Les diagrammes de dispersion}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
-\begin{question}Simplifie et dis si les expressions sont équivalentes. \quad a) $3(n+2)$ et $3n+2$ \quad b) $2(n+1)+n$ et $3n+2$ \quad c) $5n-(n-4)$ et $4n+4$\rep{25pt}{a) non ($3n+6$) \quad b) oui \quad c) oui}\end{question}
+\begin{question}Trace le diagramme de dispersion.\begin{center}\renewcommand{\arraystretch}{1.25}\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\hline\rowcolor{papier}Âge (ans) & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8\\\hline
+Valeur de l'auto (k\$) & 28 & 25 & 22 & 20 & 17 & 15 & 13 & 10\\\hline
+\end{tabular}\end{center}
+\begin{center}\begin{tikzpicture}\begin{axis}[width=8cm,height=5.5cm,xmin=0,xmax=9,ymin=0,ymax=30,xtick distance=1,ytick distance=5,xlabel={Âge (ans)},ylabel={Valeur (k\$)},grid=both,grid style={gray!30},ticklabel style={font=\scriptsize},label style={font=\small}]\ifenseignant\addplot[only marks,mark=*,reponse] coordinates {(1,28)(2,25)(3,22)(4,20)(5,17)(6,15)(7,13)(8,10)};\fi\end{axis}\end{tikzpicture}\end{center}
+Décris la relation.\rep{10pt}{Relation négative forte}\end{question}
 
-\begin{question}Des tables rectangulaires sont placées bout à bout. Chaque table accueille 2 personnes de chaque côté et 1 à chaque bout. Écris deux termes généraux différents pour le nombre de personnes et montre qu'ils sont équivalents.\rep{35pt}{$4n+2$ et $2(2n+1)$}\end{question}
+\begin{question}Quel type de relation t'attends-tu ? \quad a) taille et pointure \quad b) température extérieure et ventes de chocolat chaud \quad c) mois de naissance et taille\rep{25pt}{a) positive \quad b) négative \quad c) aucune}\end{question}
 
-\begin{question}Teste $n=1, 2, 3$ pour décider si $n^2+n$ et $n(n+1)$ sont équivalentes.\rep{25pt}{2, 6, 12 dans les deux cas ; $n(n+1)=n^2+n$ : oui}\end{question}
+\begin{question}Dans un nuage qui montre une relation positive entre la taille et la masse, un point est très loin des autres. Comment l'appelle-t-on ? Que pourrait-il signifier ?\rep{25pt}{Une valeur aberrante : une erreur de mesure ou un cas inhabituel.}\end{question}
 
-\begin{question}Trouve une expression équivalente à $6(n-2)+3n$.\rep{25pt}{$9n-12$}\end{question}
+\begin{question}Une relation forte veut-elle dire qu'une variable cause l'autre ? Donne un exemple.\rep{30pt}{Non : les ventes de crème glacée et les coups de soleil augmentent ensemble, mais c'est la chaleur qui cause les deux.}\end{question}
 
 \end{document}

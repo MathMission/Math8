@@ -1,25 +1,15 @@
 \documentclass{mmebernatchez}
-\lecon{4.2}\titrelecon{Le vocabulaire du cercle}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{4.2}\titrelecon{Des expressions équivalentes pour le terme général}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-\begin{minipage}{0.55\linewidth}
-\begin{itemize}[itemsep=1pt]
-\item \textbf{Centre} $O$ : point à égale distance de tous les points du cercle.
-\item \textbf{Rayon} $r$ : segment du centre au cercle.
-\item \textbf{Diamètre} $d$ : corde qui passe par le centre ; $d=2r$.
-\item \textbf{Corde} : segment qui relie deux points du cercle.
-\item \textbf{Arc} : partie du cercle.
-\item \textbf{Circonférence} : périmètre du cercle.
-\item \textbf{Secteur} : « pointe de tarte » entre deux rayons.
-\end{itemize}\end{minipage}\hfill\begin{minipage}{0.4\linewidth}\centering\begin{tikzpicture}[scale=1.1,every node/.style={font=\small}]\draw[thick] (0,0) circle (1.4);\fill (0,0) circle (1.5pt) node[below]{$O$};\draw (0,0)--(50:1.4) node[midway,above left]{$r$};\draw (-1.4,0)--(1.4,0);\node[below] at (-0.8,0){$d$};\draw (-120:1.4)--(-40:1.4);\node[below] at (-80:1.4){corde};\end{tikzpicture}\end{minipage}
+Deux expressions sont \textbf{équivalentes} si elles donnent la même valeur pour toutes les valeurs de la variable : $2(n+3)$ et $2n+6$.\par
+Selon la façon dont on « voit » une suite de figures, on peut obtenir des termes généraux différents mais équivalents.\par
+Pour vérifier, on \textbf{simplifie} chaque expression (distributivité, regroupement des termes semblables) ou on teste plusieurs valeurs.
+\[ 4(n-1)+4=4n-4+4=4n \]
 \end{aretenir}
-\begin{exemple}[Rayon et diamètre]
-a) Le rayon d'un cercle mesure 7,5~cm. Quel est son diamètre ? \quad b) Une roue a un diamètre de 66~cm. Quel est son rayon ?
-\rep{25pt}{a) $15$ cm \quad b) $33$ cm}
-\end{exemple}
-\begin{exemple}[La plus longue corde]
-Quelle est la plus longue corde d'un cercle ? Explique.
-\rep{25pt}{Le diamètre : c'est la seule corde qui passe par le centre.}
+\begin{exemple}[Carré de tuiles]
+Le contour d'un carré de $n$ tuiles de côté : Ana compte $4n-4$ tuiles, Ben compte $4(n-2)+4$, Kim compte $2n+2(n-2)$. Ont-ils tous raison ?
+\rep{25pt}{$4(n-2)+4=4n-4$ et $2n+2n-4=4n-4$ : les trois expressions sont équivalentes.}
 \end{exemple}
 \end{document}

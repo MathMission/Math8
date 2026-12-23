@@ -1,20 +1,14 @@
 \documentclass{mmebernatchez}
-\lecon{4.1}\titrelecon{Les diagonales des quadrilatères}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{4.1}\titrelecon{Représenter des suites}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Une \textbf{diagonale} relie deux sommets non consécutifs. Un quadrilatère a 2 diagonales.
-\begin{center}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|l|c|c|c|}\hline\rowcolor{papier} & Se coupent en leur milieu & Sont égales & Sont perpendiculaires\\\hline
-parallélogramme & oui & non & non\\\hline rectangle & oui & oui & non\\\hline losange & oui & non & oui\\\hline carré & oui & oui & oui\\\hline cerf-volant & non & non & oui\\\hline\end{tabular}\end{center}
-Ces propriétés permettent d'identifier ou de construire un quadrilatère.
+Une suite arithmétique peut être représentée par une \textbf{liste}, des \textbf{figures}, une \textbf{table de valeurs}, un \textbf{graphique} ou un \textbf{terme général}.\par
+Dans une table, la \textbf{différence} entre les termes est le \textbf{taux de variation} : c'est le coefficient de $n$ dans le terme général et l'inclinaison des points sur le graphique.\par
+Le terme « de rang 0 » (terme qu'on obtient en reculant d'un rang) est la \textbf{valeur initiale} : c'est la constante du terme général. \quad $7, 10, 13$ : rang 0 $=4$, terme général $3n+4$.
 \end{aretenir}
-\begin{exemple}[Identifier]
-Les diagonales d'un quadrilatère mesurent 6~cm et 6~cm, se coupent en leur milieu et ne sont pas perpendiculaires. Quel est ce quadrilatère ?
-\rep{25pt}{Un rectangle (non carré).}
-\end{exemple}
-\begin{exemple}[Construire]
-Construis un losange dont les diagonales mesurent 8~cm et 6~cm. Trouve la longueur d'un côté.\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\draw[dashed] (-2,0)--(2,0) (0,-1.5)--(0,1.5);\draw[thick] (-2,0)--(0,1.5)--(2,0)--(0,-1.5)--cycle;\draw (0.2,0)--(0.2,0.2)--(0,0.2);\end{tikzpicture}\end{center}
-
-\rep{20pt}{Les demi-diagonales mesurent 4 et 3 cm ; le côté mesure $\sqrt{16+9}=5$ cm (ou on le mesure).}
+\begin{exemple}[Rang 0]
+Trouve le terme général de $15, 11, 7, 3, \ldots$ en utilisant le terme de rang 0.
+\rep{25pt}{Différence $-4$ ; rang 0 : $15+4=19$ ; terme général $19-4n$}
 \end{exemple}
 \end{document}
